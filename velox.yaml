@@ -1,0 +1,13 @@
+# Velox — run suites when pull requests change this repo.
+# Create a test suite in the Velox app whose name matches `suites` below (or edit this list).
+version: 1
+on:
+  pull_request:
+    branches:
+      - main
+      - develop
+suites:
+  - Demo Regression
+settings:
+  post_comment: true
+  timeout_minutes: 30
